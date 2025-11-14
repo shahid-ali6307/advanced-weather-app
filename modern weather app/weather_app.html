@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADVANCE-WEATHER-APP</title>
+    <link rel="stylesheet" href="weather_app.css">
+</head>
+<body>
+    <div class="app">
+        <header>
+            <h1>Weather App</h1>
+            <button id="themetoggle">🌙</button> 
+        </header>
+
+        <section class="search">
+            <input type="text" id="cityinput" placeholder="Enter City Name">
+            <button id="searchbtn">Search</button>
+        </section>
+
+        <section class="current-weather">
+            <h2 id="city-name"></h2>
+            <div class="weather-details">
+              <img id="weather-icon" src="" alt="weather-icon">
+              <h3 id="temperature"></h3>
+              <p id="description">Weather-condition</p>
+              <p>Humidity : <span id="humidity">__%</span></p>
+              <p>Wind-Speed : <span id="wind-speed">m/s</span></p>
+            </div>
+        </section>
+
+
+        <section class="hourly-forecast">
+            <h2>hourly-forecast</h2>
+            <div class="hourly-container">
+                  
+            </div>
+        </section>
+
+
+        <section class="weekly-forecast">
+            <h2>7-day forecast</h2>
+            <div class="weekly-container">
+
+            </div>
+        </section>
+    </div>
+    <script src="weather_app.js"></script>
+</body>
+</html>

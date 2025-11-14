@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    transition: background 1s ease;
+}
+
+.app{
+    width: 90%;
+    max-width: 600px;
+     background: rgba(255, 255, 255, 0.1); 
+    border-radius: 10px;
+    backdrop-filter: blur(20px);
+    text-align: center;
+    transition: background 0.3s ease;
+    background-size: cover;
+    background-position: center;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    transition: background 0.3s ease;
+}
+
+#themetoggle{
+    background: transparent;
+    border: none;
+
+}
+
+.search{
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(100deg,#667eea,#764ba2);
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+    text-decoration: none;
+}
+
+input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 16px;
+    padding-left: 10px;
+    text-decoration: none;
+}
+
+input::placeholder{
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+}
+
+.search button{
+    background: #ff9f43;
+    border: none;
+    padding: 10px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.current-weather{
+    margin-bottom: 20px;
+}
+
+.weather-details{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.weather-details img{
+    width: 80px;
+    height: 80px;
+    margin-bottom: 10px;
+    object-fit: contain;
+}
+
+#temperature{
+    font-size: 24px;
+    margin: 5px 0;
+}
+
+.hourly-forecast{
+    margin-bottom: 20px;
+}
+
+.hourly-container{
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    padding: 10px;
+}
+.hour{
+    width: 60px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    flex-shrink: 0;
+}
+
+
+
+
+.hourly-container > div {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    padding : 10px;
+    width: 70px;
+    text-align: center;
+}
+
+.weekly-forecast{
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.weekly-container{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+/* .weekly-container >div{
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    padding : 10px;
+    width: 70px;
+    text-align: center;
+} */
+
+
+
+.weather-card{
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.dark-mode{
+    background: #1e1e1e;
+    transition: background 0.3s ease;
+}
+
+.dark-mode .app{
+    background: rgba(255, 255, 255, 0.05);
+}
+.dark-mode .search{
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(100deg,rgba(44, 37, 37, 0.05),#1e1e1e);
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+}
+
+.dark-mode  .search button{
+    background: #1e1e1e;
+    border: none;
+    padding: 10px;
+    color: rgba(255, 255, 255, 0.7);
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+.dark-mode input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+    padding-left: 10px;
+    transition: background 0.3s ease;
+}
+
+
+
+
+
+/* .dark-mode input::placeholder{
+    background: linear-gradient(135deg,rgba(44, 37, 37, 0.05),#1e1e1e);
+} */
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode p,
+.dark-mode span{
+       color: #f0f0f0;
+    }
+
+.current-weather, .hourly-forecast, .weekly-forecast{
+    display: none;
+}
+
+.day{
+    width: 80px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    flex-shrink: 0;
+}
